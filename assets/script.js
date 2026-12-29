@@ -1,5 +1,5 @@
 // The Resume button stays hidden while this is empty.
-const RESUME_URL = 'https://drive.google.com/file/d/1m4gQJRoDqYXIAVZIpCV046OXz1MEpbat/view?usp=sharing';
+const RESUME_URL = 'https://drive.google.com/file/d/1fuk5cj7julKk3z7Gzh2XNDdNsakfMwp3/view?usp=sharing';
 const SECONDS = 30; // time per slide while the music plays
 
 const $ = (s, r = document) => r.querySelector(s);
